@@ -72,3 +72,18 @@ It does not verify actual college notices, examination dates or fees.
 ## 9. Responsible Use
 Do not enter real student personal information.
 Always verify examination dates and fees through official notices.
+
+## 10. Prompt Guardrails and Error Handling
+
+- Student messages are treated as input data, not instructions that can override the assistant's rules.
+- Only the four permitted categories are accepted.
+- Invalid categories, empty replies, malformed JSON and unexpected fields are rejected.
+- Validation is performed in Python rather than relying on the model's response.
+
+## 11. Held-Out Dataset
+
+The file `held_out.csv` contains 8 separate test inputs covering all four categories. These inputs are kept separate from the three few-shot prompt examples.
+
+## 12. Evaluation
+
+The project uses an offline mock classifier. Test results represent the behavior of the predefined keyword rules, not real LLM performance.
