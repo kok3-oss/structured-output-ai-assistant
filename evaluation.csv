@@ -1,0 +1,4 @@
+Test,Expected behavior,Actual behavior
+T01,Four categories allowed; invalid labels and empty replies rejected,All four categories used; invalid category and empty reply rejected; malformed JSON and extra fields rejected
+T02,Twelve distinct messages evaluated and mock visibly identified,12 messages evaluated; 12 passed; 0 failed; OFFLINE MOCK displayed
+T03,Two prompt versions and held-out input list submitted,Prompt versions 1 and 2 displayed; 8 held-out inputs listed

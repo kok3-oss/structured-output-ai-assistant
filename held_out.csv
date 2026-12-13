@@ -1,0 +1,10 @@
+
+Test_ID,Message,Expected_Category
+H01,How can I borrow a novel?,library
+H02,What are the library opening hours?,library
+H03,Where is the exam timetable?,exams
+H04,How can I download my hall ticket?,exams
+H05,Where is the physics lab?,laboratory
+H06,What are the lab timings?,laboratory
+H07,Where is the college bus stop?,other
+H08,How can I get a college ID card?,other
